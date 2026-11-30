@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-23T20:20:57.687312+00:00",
+  "generated_at_utc": "2026-11-30T21:42:58.174797+00:00",
   "sources": {
     "cvdprevent": {
       "file_count": 106,
@@ -433,7 +433,7 @@
     },
     "fingertips": {
       "file_count": 17,
-      "total_bytes": 8225620,
+      "total_bytes": 8225726,
       "files": [
         {
           "path": "fingertips/93722_region.csv",
@@ -501,13 +501,13 @@
         },
         {
           "path": "fingertips/manifest.json",
-          "bytes": 1543
+          "bytes": 1649
         }
       ]
     },
     "cqc": {
-      "file_count": 13,
-      "total_bytes": 245916462,
+      "file_count": 14,
+      "total_bytes": 264893382,
       "files": [
         {
           "path": "cqc/2026-11-16_CQC_directory.csv",
@@ -543,7 +543,7 @@
         },
         {
           "path": "cqc/2026-11-23_CQC_directory.csv",
-          "bytes": 19039222
+          "bytes": 18982026
         },
         {
           "path": "cqc/2026-09-28_CQC_directory.csv",
@@ -556,6 +556,10 @@
         {
           "path": "cqc/2026-10-05_CQC_directory.csv",
           "bytes": 18903228
+        },
+        {
+          "path": "cqc/2026-11-30_CQC_directory.csv",
+          "bytes": 19034116
         },
         {
           "path": "cqc/2026-10-19_CQC_directory.csv",
@@ -794,16 +798,20 @@
       ]
     },
     "gp_patient_survey": {
-      "file_count": 50,
-      "total_bytes": 406895342,
+      "file_count": 55,
+      "total_bytes": 447584125,
       "files": [
+        {
+          "path": "gp_patient_survey/GPPS-2026-11-30-practice-filtered.csv",
+          "bytes": 17396258
+        },
         {
           "path": "gp_patient_survey/GPPS-2026-09-21-pcn.csv",
           "bytes": 22259569
         },
         {
           "path": "gp_patient_survey/GPPS-2026-11-23-practice-filtered.csv",
-          "bytes": 17396258
+          "bytes": 17390091
         },
         {
           "path": "gp_patient_survey/GPPS-2026-09-21-region.csv",
@@ -830,16 +838,20 @@
           "bytes": 183733
         },
         {
+          "path": "gp_patient_survey/GPPS-2026-11-30-region.csv",
+          "bytes": 183741
+        },
+        {
           "path": "gp_patient_survey/GPPS-2026-10-05-national.csv",
           "bytes": 55803
         },
         {
           "path": "gp_patient_survey/GPPS-2026-11-23-ics.csv",
-          "bytes": 799624
+          "bytes": 799587
         },
         {
           "path": "gp_patient_survey/GPPS-2026-11-23-region.csv",
-          "bytes": 183741
+          "bytes": 183733
         },
         {
           "path": "gp_patient_survey/GPPS-2026-09-16-national.csv",
@@ -902,6 +914,10 @@
           "bytes": 22259569
         },
         {
+          "path": "gp_patient_survey/GPPS-2026-11-30-pcn.csv",
+          "bytes": 22260867
+        },
+        {
           "path": "gp_patient_survey/GPPS-2026-10-05-practice-filtered.csv",
           "bytes": 17390091
         },
@@ -911,11 +927,15 @@
         },
         {
           "path": "gp_patient_survey/GPPS-2026-11-23-national.csv",
-          "bytes": 55805
+          "bytes": 55803
         },
         {
           "path": "gp_patient_survey/GPPS-2026-09-15-national.csv",
           "bytes": 55803
+        },
+        {
+          "path": "gp_patient_survey/GPPS-2026-11-30-national.csv",
+          "bytes": 55805
         },
         {
           "path": "gp_patient_survey/GPPS-2026-11-16-national.csv",
@@ -974,8 +994,12 @@
           "bytes": 22259569
         },
         {
+          "path": "gp_patient_survey/GPPS-2026-11-30-ics.csv",
+          "bytes": 799624
+        },
+        {
           "path": "gp_patient_survey/GPPS-2026-11-23-pcn.csv",
-          "bytes": 22260867
+          "bytes": 22259569
         },
         {
           "path": "gp_patient_survey/GPPS-2026-10-05-region.csv",
@@ -1000,8 +1024,8 @@
       ]
     },
     "cqc_ratings": {
-      "file_count": 9,
-      "total_bytes": 10070062,
+      "file_count": 10,
+      "total_bytes": 11180724,
       "files": [
         {
           "path": "cqc_ratings/CQC-ratings-2026-09-21.csv",
@@ -1010,6 +1034,10 @@
         {
           "path": "cqc_ratings/CQC-ratings-2026-10-19.csv",
           "bytes": 1116952
+        },
+        {
+          "path": "cqc_ratings/CQC-ratings-2026-11-30.csv",
+          "bytes": 1116926
         },
         {
           "path": "cqc_ratings/CQC-ratings-2026-11-16.csv",
@@ -1025,7 +1053,7 @@
         },
         {
           "path": "cqc_ratings/CQC-ratings-2026-11-23.csv",
-          "bytes": 1117873
+          "bytes": 1111609
         },
         {
           "path": "cqc_ratings/CQC-ratings-2026-09-16.csv",
