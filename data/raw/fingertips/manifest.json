@@ -1,9 +1,10 @@
 {
-  "fetched_at_utc": "2026-11-30T18:32:14.361926+00:00",
+  "fetched_at_utc": "2026-12-07T18:37:32.716510+00:00",
   "files": [
     "93722_england.csv",
     "93722_region.csv",
     "93722_icb.csv",
+    "93255_england.csv",
     "241_england.csv",
     "241_region.csv",
     "241_icb.csv",
@@ -18,11 +19,6 @@
     "90362_icb.csv"
   ],
   "failed": [
-    {
-      "indicator_id": 93255,
-      "level": "england",
-      "error": "Remote end closed connection without response"
-    },
     {
       "indicator_id": 93255,
       "level": "region",
