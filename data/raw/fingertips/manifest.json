@@ -1,24 +1,27 @@
 {
-  "fetched_at_utc": "2026-12-07T18:37:32.716510+00:00",
-  "files": [
-    "93722_england.csv",
-    "93722_region.csv",
-    "93722_icb.csv",
-    "93255_england.csv",
-    "241_england.csv",
-    "241_region.csv",
-    "241_icb.csv",
-    "91547_england.csv",
-    "91547_icb.csv",
-    "93881_england.csv",
-    "93881_icb.csv",
-    "93015_england.csv",
-    "93015_icb.csv",
-    "93465_england.csv",
-    "90362_england.csv",
-    "90362_icb.csv"
-  ],
+  "fetched_at_utc": "2026-12-15T00:45:28.345732+00:00",
+  "files": [],
   "failed": [
+    {
+      "indicator_id": 93722,
+      "level": "england",
+      "note": "empty -- indicator may not publish at this geography"
+    },
+    {
+      "indicator_id": 93722,
+      "level": "region",
+      "note": "empty -- indicator may not publish at this geography"
+    },
+    {
+      "indicator_id": 93722,
+      "level": "icb",
+      "note": "empty -- indicator may not publish at this geography"
+    },
+    {
+      "indicator_id": 93255,
+      "level": "england",
+      "note": "empty -- indicator may not publish at this geography"
+    },
     {
       "indicator_id": 93255,
       "level": "region",
@@ -30,8 +33,38 @@
       "note": "empty -- indicator may not publish at this geography"
     },
     {
+      "indicator_id": 241,
+      "level": "england",
+      "note": "empty -- indicator may not publish at this geography"
+    },
+    {
+      "indicator_id": 241,
+      "level": "region",
+      "note": "empty -- indicator may not publish at this geography"
+    },
+    {
+      "indicator_id": 241,
+      "level": "icb",
+      "note": "empty -- indicator may not publish at this geography"
+    },
+    {
+      "indicator_id": 91547,
+      "level": "england",
+      "note": "empty -- indicator may not publish at this geography"
+    },
+    {
       "indicator_id": 91547,
       "level": "region",
+      "note": "empty -- indicator may not publish at this geography"
+    },
+    {
+      "indicator_id": 91547,
+      "level": "icb",
+      "note": "empty -- indicator may not publish at this geography"
+    },
+    {
+      "indicator_id": 93881,
+      "level": "england",
       "note": "empty -- indicator may not publish at this geography"
     },
     {
@@ -40,8 +73,28 @@
       "note": "empty -- indicator may not publish at this geography"
     },
     {
+      "indicator_id": 93881,
+      "level": "icb",
+      "note": "empty -- indicator may not publish at this geography"
+    },
+    {
+      "indicator_id": 93015,
+      "level": "england",
+      "note": "empty -- indicator may not publish at this geography"
+    },
+    {
       "indicator_id": 93015,
       "level": "region",
+      "note": "empty -- indicator may not publish at this geography"
+    },
+    {
+      "indicator_id": 93015,
+      "level": "icb",
+      "note": "empty -- indicator may not publish at this geography"
+    },
+    {
+      "indicator_id": 93465,
+      "level": "england",
       "note": "empty -- indicator may not publish at this geography"
     },
     {
@@ -56,7 +109,17 @@
     },
     {
       "indicator_id": 90362,
+      "level": "england",
+      "note": "empty -- indicator may not publish at this geography"
+    },
+    {
+      "indicator_id": 90362,
       "level": "region",
+      "note": "empty -- indicator may not publish at this geography"
+    },
+    {
+      "indicator_id": 90362,
+      "level": "icb",
       "note": "empty -- indicator may not publish at this geography"
     }
   ]
